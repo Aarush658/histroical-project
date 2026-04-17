@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>History Timeline</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <i class="fas fa-landmark"></i>
+        <span>HISTORY<span class="logo-highlight">TIMELINE</span></span>
+      </div>
+      
+      <nav class="main-nav">
+        <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+        <a href="#"><i class="fas fa-tv"></i> Shows</a>
+        <a href="#"><i class="fas fa-calendar-day"></i> This Day</a>
+        <a href="#"><i class="fas fa-video"></i> Videos</a>
+        <a href="#"><i class="fas fa-book"></i> Articles</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="btn-search"><i class="fas fa-search"></i></button>
+        <button class="btn-menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">FEATURED</div>
+    <h1 class="hero-title">The Fall of the Berlin Wall</h1>
+    <p class="hero-subtitle">How a single night in 1989 changed the course of world history</p>
+    <div class="hero-meta">
+      <span class="meta-item"><i class="far fa-calendar"></i> November 9, 1989</span>
+      <span class="meta-item"><i class="fas fa-tag"></i> Cold War</span>
+      <span class="meta-item"><i class="far fa-clock"></i> 8 min read</span>
+    </div>
+    <button class="btn-hero"><i class="fas fa-play-circle"></i> Watch Documentary</button>
+  </div>
+  <div class="hero-overlay"></div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="container main-grid">
+  
+  <!-- LEFT COLUMN - FEATURED ARTICLES -->
+  <section class="featured-articles">
+    <h2 class="section-title">Today's Featured</h2>
+    
+    <article class="article-card">
+      <div class="article-image">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ancient Rome">
+        <span class="article-category">Ancient History</span>
+      </div>
+      <div class="article-content">
+        <h3>The Rise and Fall of the Roman Empire</h3>
+        <p>Discover how Rome evolved from a small settlement to a vast empire spanning three continents.</p>
+        <div class="article-footer">
+          <span><i class="far fa-eye"></i> 2.4K views</span>
+          <span><i class="far fa-comment"></i> 142</span>
+        </div>
+      </div>
+    </article>
+    
+    <article class="article-card">
+      <div class="article-image">
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Space Exploration">
+        <span class="article-category">Space Race</span>
+      </div>
+      <div class="article-content">
+        <h3>Apollo 11: One Giant Leap</h3>
+        <p>The untold stories behind humanity's first steps on the lunar surface.</p>
+        <div class="article-footer">
+          <span><i class="far fa-eye"></i> 3.1K views</span>
+          <span><i class="far fa-comment"></i> 89</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  
+  <!-- CENTER COLUMN - TIMELINE -->
+  <section class="timeline-section">
+    <div class="timeline-header">
+      <h2 class="section-title">Historical Timeline</h2>
+      <div class="timeline-nav">
+        <button class="timeline-btn active">All</button>
+        <button class="timeline-btn">Ancient</button>
+        <button class="timeline-btn">Medieval</button>
+        <button class="timeline-btn">Modern</button>
+      </div>
+    </div>
+    
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">1776</div>
+        <div class="timeline-content">
+          <h3>Declaration of Independence</h3>
+          <p>The Continental Congress adopts the Declaration of Independence.</p>
+          <span class="timeline-tag">American Revolution</span>
+        </div>
+      </div>
+      
+      <div class="timeline-item">
+        <div class="timeline-year">1969</div>
+        <div class="timeline-content">
+          <h3>Moon Landing</h3>
+          <p>Neil Armstrong becomes the first human to walk on the Moon.</p>
+          <span class="timeline-tag">Space Exploration</span>
+        </div>
+      </div>
+      
+      <div class="timeline-item">
+        <div class="timeline-year">1989</div>
+        <div class="timeline-content">
+          <h3>Berlin Wall Falls</h3>
+          <p>East Germany opens border crossings, leading to the wall's demolition.</p>
+          <span class="timeline-tag">Cold War</span>
+        </div>
+      </div>
+      
+      <div class="timeline-more">
+        <button id="loadMoreBtn" class="btn-load">
+          <i class="fas fa-history"></i> Load More Events
+        </button>
+      </div>
+    </div>
+  </section>
+  
+  <!-- RIGHT COLUMN - TRENDING -->
+  <aside class="trending-sidebar">
+    <h2 class="section-title">Trending Now</h2>
+    
+    <div class="trending-list">
+      <div class="trending-item">
+        <span class="trending-rank">1</span>
+        <div class="trending-content">
+          <h4>Secret WWII Documents</h4>
+          <p>Recently declassified files reveal new insights</p>
+          <div class="trending-meta">
+            <span><i class="fas fa-fire"></i> Trending</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="trending-item">
+        <span class="trending-rank">2</span>
+        <div class="trending-content">
+          <h4>Egyptian Tomb Discovered</h4>
+          <p>Archaeologists uncover untouched burial chamber</p>
+          <div class="trending-meta">
+            <span><i class="fas fa-arrow-up"></i> +245</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="trending-item">
+        <span class="trending-rank">3</span>
+        <div class="trending-content">
+          <h4>Viking Ship Found</h4>
+          <p>Perfectly preserved vessel discovered in Norway</p>
+          <div class="trending-meta">
+            <span><i class="far fa-eye"></i> 5.2K</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="today-history">
+      <h3><i class="fas fa-calendar-alt"></i> On This Day</h3>
+      <div class="today-content" id="todayHistory">
+        <!-- Filled by JavaScript -->
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <i class="fas fa-landmark"></i>
+        <span>HistoryTimeline</span>
+      </div>
+      <p class="footer-tagline">Exploring the past to understand the present</p>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p class="footer-copyright">&copy; 2024 HistoryTimeline. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+Displaying index.html.
+Enable desktop notifications for Gmail.
+   OK  No, thanks
+2 of 17
+(no subject)
+Inbox
+
+Aarush baghel <saurabhbaghel288@gmail.com>
+Wed 4 Feb, 11:34
+to me
+
+
+ index.html
+
+ script.js
+
+ style.css
+ 3 attachment
+  •  Scanned by Gmail
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>History Timeline</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <i class="fas fa-landmark"></i>
+        <span>HISTORY<span class="logo-highlight">TIMELINE</span></span>
+      </div>
+      
+      <nav class="main-nav">
+        <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+        <a href="#"><i class="fas fa-tv"></i> Shows</a>
+        <a href="#"><i class="fas fa-calendar-day"></i> This Day</a>
+        <a href="#"><i class="fas fa-video"></i> Videos</a>
+        <a href="#"><i class="fas fa-book"></i> Articles</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="btn-search"><i class="fas fa-search"></i></button>
+        <button class="btn-menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">FEATURED</div>
+    <h1 class="hero-title">The Fall of the Berlin Wall</h1>
+    <p class="hero-subtitle">How a single night in 1989 changed the course of world history</p>
+    <div class="hero-meta">
+      <span class="meta-item"><i class="far fa-calendar"></i> November 9, 1989</span>
+      <span class="meta-item"><i class="fas fa-tag"></i> Cold War</span>
+      <span class="meta-item"><i class="far fa-clock"></i> 8 min read</span>
+    </div>
+    <button class="btn-hero"><i class="fas fa-play-circle"></i> Watch Documentary</button>
+  </div>
+  <div class="hero-overlay"></div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="container main-grid">
+  
+  <!-- LEFT COLUMN - FEATURED ARTICLES -->
+  <section class="featured-articles">
+    <h2 class="section-title">Today's Featured</h2>
+    
+    <article class="article-card">
+      <div class="article-image">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ancient Rome">
+        <span class="article-category">Ancient History</span>
+      </div>
+      <div class="article-content">
+        <h3>The Rise and Fall of the Roman Empire</h3>
+        <p>Discover how Rome evolved from a small settlement to a vast empire spanning three continents.</p>
+        <div class="article-footer">
+          <span><i class="far fa-eye"></i> 2.4K views</span>
+          <span><i class="far fa-comment"></i> 142</span>
+        </div>
+      </div>
+    </article>
+    
+    <article class="article-card">
+      <div class="article-image">
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Space Exploration">
+        <span class="article-category">Space Race</span>
+      </div>
+      <div class="article-content">
+        <h3>Apollo 11: One Giant Leap</h3>
+        <p>The untold stories behind humanity's first steps on the lunar surface.</p>
+        <div class="article-footer">
+          <span><i class="far fa-eye"></i> 3.1K views</span>
+          <span><i class="far fa-comment"></i> 89</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  
+  <!-- CENTER COLUMN - TIMELINE -->
+  <section class="timeline-section">
+    <div class="timeline-header">
+      <h2 class="section-title">Historical Timeline</h2>
+      <div class="timeline-nav">
+        <button class="timeline-btn active">All</button>
+        <button class="timeline-btn">Ancient</button>
+        <button class="timeline-btn">Medieval</button>
+        <button class="timeline-btn">Modern</button>
+      </div>
+    </div>
+    
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">1776</div>
+        <div class="timeline-content">
+          <h3>Declaration of Independence</h3>
+          <p>The Continental Congress adopts the Declaration of Independence.</p>
+          <span class="timeline-tag">American Revolution</span>
+        </div>
+      </div>
+      
+      <div class="timeline-item">
+        <div class="timeline-year">1969</div>
+        <div class="timeline-content">
+          <h3>Moon Landing</h3>
+          <p>Neil Armstrong becomes the first human to walk on the Moon.</p>
+          <span class="timeline-tag">Space Exploration</span>
+        </div>
+      </div>
+      
+      <div class="timeline-item">
+        <div class="timeline-year">1989</div>
+        <div class="timeline-content">
+          <h3>Berlin Wall Falls</h3>
+          <p>East Germany opens border crossings, leading to the wall's demolition.</p>
+          <span class="timeline-tag">Cold War</span>
+        </div>
+      </div>
+      
+      <div class="timeline-more">
+        <button id="loadMoreBtn" class="btn-load">
+          <i class="fas fa-history"></i> Load More Events
+        </button>
+      </div>
+    </div>
+  </section>
+  
+  <!-- RIGHT COLUMN - TRENDING -->
+  <aside class="trending-sidebar">
+    <h2 class="section-title">Trending Now</h2>
+    
+    <div class="trending-list">
+      <div class="trending-item">
+        <span class="trending-rank">1</span>
+        <div class="trending-content">
+          <h4>Secret WWII Documents</h4>
+          <p>Recently declassified files reveal new insights</p>
+          <div class="trending-meta">
+            <span><i class="fas fa-fire"></i> Trending</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="trending-item">
+        <span class="trending-rank">2</span>
+        <div class="trending-content">
+          <h4>Egyptian Tomb Discovered</h4>
+          <p>Archaeologists uncover untouched burial chamber</p>
+          <div class="trending-meta">
+            <span><i class="fas fa-arrow-up"></i> +245</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="trending-item">
+        <span class="trending-rank">3</span>
+        <div class="trending-content">
+          <h4>Viking Ship Found</h4>
+          <p>Perfectly preserved vessel discovered in Norway</p>
+          <div class="trending-meta">
+            <span><i class="far fa-eye"></i> 5.2K</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="today-history">
+      <h3><i class="fas fa-calendar-alt"></i> On This Day</h3>
+      <div class="today-content" id="todayHistory">
+        <!-- Filled by JavaScript -->
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <i class="fas fa-landmark"></i>
+        <span>HistoryTimeline</span>
+      </div>
+      <p class="footer-tagline">Exploring the past to understand the present</p>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p class="footer-copyright">&copy; 2024 HistoryTimeline. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
